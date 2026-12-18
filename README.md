@@ -1,9 +1,6 @@
 # 📅 Evently App (Flutter)
 
-A beautifully crafted Flutter app for browsing and discovering events, built with **Firebase** and
-smooth UI transitions. It uses clean UI design principles and dynamic data rendering to deliver a
-simple and intuitive user experience. The app supporting **English and Arabic** languages and also
-supporting **Light Mode and Dark Mode**.
+An events app built with Flutter and Firebase. Users browse events, create and edit their own, and see event locations on a map. Supports English and Arabic, and light and dark mode.
 
 <p align="center">
   <img src="screenshots/evently_app_cover.png" alt="evently_app_cover" width="800" hspace="10" />
@@ -11,37 +8,27 @@ supporting **Light Mode and Dark Mode**.
 
 ---
 
-## 📹 App Demo:
+## 📹 App Demo
 
-- watch this video:
-
-https://www.loom.com/share/894c2934f61c4f23875943c2712040d2?sid=873c1ea1-36a7-41bc-a1c3-0ae78a1c7488
+- Watch this video: https://www.loom.com/share/894c2934f61c4f23875943c2712040d2?sid=873c1ea1-36a7-41bc-a1c3-0ae78a1c7488
 
 ---
 
 ## 📱 Features
 
-- 🚀 Clean and modern onboarding screens
-
-- 📌 Event listings with images and detailed descriptions
-
-- 🗺️ Google Maps integration for event locations
-
-- 🔄 Custom navigation bar with smooth page transitions
-
-- 🌐 The app supports both **English** and **Arabic** languages.
-
-- 🌗 Light & dark theme support
-
-- 📱 Responsive UI for different screen sizes
-
-- 🔧 Built with clean code principles and reusable components
-
-- 🔥 Depending on Firebase (Authentication + Storage)
+- 🚀 Onboarding screens.
+- 📌 Event listings with images and descriptions.
+- 🗺 Google Maps integration for event locations.
+- ➕ Create and edit your own events.
+- 🔄 Custom bottom navigation bar.
+- ⭐ Favourites.
+- 🌐 English and Arabic.
+- 🌗 Light and dark mode.
+- 🔥 Firebase Authentication and Cloud Firestore.
 
 ---
 
-## 📸 screenshots
+## 📸 Screenshots
 
 ### 🟦 Splash Screen
 
@@ -181,5 +168,3 @@ https://www.loom.com/share/894c2934f61c4f23875943c2712040d2?sid=873c1ea1-36a7-41
 ### 🌍 APIs & Integrations
 
 ![Google Maps](https://img.shields.io/badge/Google%20Maps-4285F4?style=for-the-badge&logo=google-maps&logoColor=white)
-
----
